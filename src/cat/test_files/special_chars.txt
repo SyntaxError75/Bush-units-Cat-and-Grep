@@ -1,0 +1,7 @@
+Line with    tabs
+Line with
+
+
+multiple newlines
+Special chars test
+Line with carriage return
